@@ -1,0 +1,23 @@
+# Player data and game assets
+*.scop
+*.scoc
+*.sav
+*.dds
+*.log
+*.db[0-9]*
+*.dmp
+*.zip
+*.7z
+*.rar
+*.exe
+*.dll
+*.pdb
+appdata/
+savedgames/
+all.spawn
+/fixtures/private/
+/local/
+/vendor/
+.env
+.env.*
+__pycache__/
