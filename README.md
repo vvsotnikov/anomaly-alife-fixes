@@ -8,6 +8,16 @@ A shared investigation of offline combat and squad travel in S.T.A.L.K.E.R. Anom
 - [Reproduction notes](docs/reproduction.md) explain the cross-map encounter, the population filter and the Garbage to Bar movement test.
 - [The Lua test](tests/offline-combat.lua) runs outside the game with an unpacked copy of Anomaly's combat script.
 
+## Work in progress
+
+| Milestone | First question |
+| --- | --- |
+| [Offline combat correctness](https://github.com/vvsotnikov/anomaly-alife-fixes/milestone/1) | Can we [prevent cross-map encounters](https://github.com/vvsotnikov/anomaly-alife-fixes/issues/1) while preserving nearby encounters on the same level? |
+| [Travel continuity](https://github.com/vvsotnikov/anomaly-alife-fixes/milestone/2) | Does progress survive reloading a save and bringing a squad online? |
+| [Artifact quest playtests](https://github.com/vvsotnikov/anomaly-alife-fixes/milestone/3) | Can the player accept the task and keep tracking its carrier after changing maps? |
+
+Keep [gameplay proposals](https://github.com/vvsotnikov/anomaly-alife-fixes/labels/design) separate from fixes with a known expected result. The first combat change should leave the population threshold and encounter distance alone.
+
 ## Run the test
 
 From the repository root, use Lua 5.1 or LuaJIT with a trusted local copy of the game script. The harness executes that file with simulated engine interfaces. It counts calls to the battle function and does not open saves.
